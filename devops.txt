@@ -1,0 +1,107 @@
+# Desafio: Implementação de Práticas DevOps em um Ambiente Não-Tecnológico  
+## Empresa: Adialmeisn Distribuidora de Materiais
+
+---
+
+## 1# Diagnóstico Cultural (C de CALMS)
+
+- Processo de recebimento de pedidos feito de forma manual pelo WhatsApp.
+- Auxiliares administrativos recebem mensagens, interpretam pedidos, geram boletos manualmente e imprimem folhas.
+- Essas folhas são levadas até o fundo da loja para a equipe de logística separar os materiais.
+- Processo lento, com retrabalho, erros e sobrecarga nos funcionários.
+- Comunicação fragmentada entre atendimento, administrativo e logística.
+- Falta visão do processo como um todo (fim a fim).
+
+O principal problema cultural é que cada área trabalha isolada, sem responsabilidade compartilhada pelo fluxo completo de entrega ao cliente.
+
+---
+
+## 2# Automação (A de CALMS)
+
+- Criação de um catálogo digital precificado (site + WhatsApp).
+- Chatbot treinado para receber pedidos e validar informações.
+- Direcionamento do cliente para o site quando necessário.
+- Opção de agendamento de entrega ou retirada na loja.
+- Geração automática de pagamento (boleto, Pix ou link).
+- Painel de pedidos em tempo real para a equipe de separação.
+- Impressão automática da ordem de separação para logística.
+
+ A automação elimina tarefas manuais repetitivas, reduz erros e acelera o fluxo de trabalho.
+
+---
+
+## 3# Mensuração e Compartilhamento de Conhecimento (M e S de CALMS)
+
+### Métricas:
+- Tempo médio por pedido (antes/depois).
+- Taxa de erro nos pedidos.
+- Tempo de separação e entrega.
+- Nível de satisfação do cliente.
+- Índice de retrabalho.
+
+### Compartilhamento:
+- Reuniões rápidas entre administrativo, logística e TI.
+- Documentação simples dos processos.
+- Treinamentos curtos para uso do sistema.
+- Retrospectivas para melhorias contínuas.
+
+---
+
+## 4# Três Maneiras do DevOps
+
+### Primeira Maneira – Acelerar o Fluxo
+
+- Catálogo simples com medidas e especificações claras.
+- Geração de token/ID por pedido.
+- Painel com pedidos em tempo real para logística.
+- Impressão automática da ordem de separação.
+- Redução de etapas manuais.
+
+---
+
+### Segunda Maneira – Ampliar o Feedback
+
+- Sistema de feedback no final da compra.
+- Coleta de opiniões dos clientes.
+- Feedback interno entre as áreas sobre o fluxo.
+
+---
+
+### Terceira Maneira – Experimentar e Aprender
+
+- Treinamento prático no novo sistema.
+- Espaço para sugestões e ajustes.
+- Erros tratados como aprendizado.
+- Cultura de melhoria contínua.
+
+---
+
+## 5# Descrição da Empresa
+
+- A Adialmeisn Distribuidora de Materiais é especializada na entrega de materiais para construção, elétricos e itens para residência.
+- Missão: entregar produtos confiáveis, de qualidade e com agilidade.
+
+### Equipe:
+- Administrativo: 2 auxiliares (pedidos, boletos, notas).
+- Logística: 2 motoristas + 3 separadores.
+
+### Projetos em andamento:
+- Integração do time de TI para automatizar o workflow.
+
+---
+
+## 6# Dados de Desempenho (Antes da Automação)
+
+- Tempo médio por pedido: 30 a 60 minutos.
+- Tempo perdido com impressão/deslocamento: ~15 minutos por pedido.
+- Muitos problemas em dias de alta demanda.
+
+---
+
+## 7# Resultados Esperados
+
+- Redução forte do tempo por pedido.
+- Menos erros e retrabalho.
+- Mais qualidade de vida para os funcionários.
+- Entrega mais rápida e assertiva ao cliente.
+- Fluxo de trabalho mais ágil e colaborativo.
